@@ -38,6 +38,7 @@ const PORTFOLIO_DATA = {
   },
 
   tickerItems: [
+    "FOUNDER’S OFFICE @ RUSH (JOINRUSH.IN) • ORGANIC GROWTH & REELS",
     "“SH*T! I HAVE NO IDEAS!” IS PART OF THE PROCESS",
     "BODY? BUILT. LIFE? CHILL. BLOATING? NONE.",
     "THE END OF EVERY BORING FRIDAY HAS ARRIVED",
@@ -50,13 +51,108 @@ const PORTFOLIO_DATA = {
     stripMiddle: "Portfolio",
     stripBottom: "Preetpal Singh",
     headline: "Copywriter, Scriptwriter & Content Strategist",
+    currentStatus:
+      "Currently driving organic growth, Founder-POV Reel scripts, and brand storytelling in the Founder’s Office at Rush (joinrush.in) alongside my creative writing and content strategy work.",
     subheadline:
-      "I write words people actually finish reading. Bengaluru-based writer, 2× published author, and founder of @poets_launchpad with a B.Tech CSE background, turning technical products, D2C brands, and everyday human friction into stories that hold attention.",
+      "I write words people actually finish reading. Currently in the Founder’s Office at Rush (joinrush.in) scaling organic growth and short-form Reels in Bengaluru. 2× published author and founder of @poets_launchpad with a B.Tech CSE background, turning technical products, consumer apps, and everyday human friction into stories that hold attention.",
     badges: [
+      "Founder’s Office @ Rush",
       "Bengaluru, IN",
       "B.Tech CSE",
       "2× Published Author",
       "@poets_launchpad"
+    ],
+    skills: [
+      "Short-Form Scriptwriting",
+      "Organic Growth",
+      "Founder-POV Content",
+      "Reels Strategy",
+      "D2C & B2B Copywriting",
+      "Brand Storytelling",
+      "Bilingual Copy (English / Hinglish / Hindi)"
+    ]
+  },
+
+  experience: [
+    {
+      id: "exp-rush",
+      isCurrent: true,
+      badge: "CURRENT ROLE // FOUNDER’S OFFICE",
+      title: "Marketing & Content Intern | Founder’s Office",
+      company: "Rush (joinrush.in)",
+      companyUrl: "https://joinrush.in",
+      brandId: "rush",
+      dates: "Dec 2026 - Present",
+      location: "Bengaluru, India (Remote / Hybrid)",
+      bullets: [
+        "Working directly with Founder Abhiraj Tayer to drive zero-ad-spend organic user acquisition and scale Rush to its next 1,000 users in Bengaluru.",
+        "Writing high-retention Founder-POV and localized Hinglish/English Reel scripts built around Bengaluru youth and going-out behaviors.",
+        "Running trend research, grassroots content experiments, and on-ground venue shoots while tracking content performance to iterate rapidly."
+      ],
+      skills: [
+        "Short-Form Scriptwriting",
+        "Organic Growth",
+        "Founder-POV Content",
+        "Reels Strategy",
+        "Content Strategy"
+      ]
+    },
+    {
+      id: "exp-poets",
+      isCurrent: true,
+      badge: "COMMUNITY & PUBLISHING",
+      title: "Founder & Creative Lead",
+      company: "The Poet's Launchpad (@poets_launchpad)",
+      companyUrl: "https://www.instagram.com/poets_launchpad",
+      brandId: null,
+      dates: "2024 - Present",
+      location: "Bengaluru, India",
+      bullets: [
+        "Built an independent literary community and web hub for emerging writers across English, Hindi, and Urdu from scratch.",
+        "Conceptualized, wrote campaign hooks, and executed 3 flagship poetry competitions including Verse Quest 1.0, Verse Quest 2.0 (Book Edition), and Quest of Verse."
+      ],
+      skills: [
+        "Community Growth",
+        "Campaign Copywriting",
+        "Editorial Curation",
+        "Anthology Publishing"
+      ]
+    }
+  ],
+
+  liveBrandWork: {
+    tag: "LIVE BRAND WORK • SHORT-FORM & GROWTH",
+    status: "ACTIVE // FOUNDER’S OFFICE AT RUSH",
+    title: "Rush | Organic Growth & Founder-POV Reels",
+    company: "Rush (joinrush.in)",
+    companyUrl: "https://joinrush.in",
+    role: "Marketing & Content Intern | Founder’s Office (with Founder Abhiraj Tayer)",
+    description:
+      "Scripting hyper-local short-form Reels and visual hooks in the Founder’s Office at Rush to drive organic app adoption among Bengaluru's 20s crowd without paid ads.",
+    skills: [
+      "Reels Scripts",
+      "Founder-POV Hooks",
+      "Organic Growth",
+      "Content Strategy",
+      "Short-Form Scriptwriting",
+      "Reels Strategy"
+    ],
+    pillars: [
+      {
+        label: "01. ZERO-AD-SPEND GROWTH",
+        detail:
+          "Working directly with Founder Abhiraj Tayer to drive organic user acquisition and scale Rush toward its next 1,000 users across Bengaluru."
+      },
+      {
+        label: "02. FOUNDER-POV & LOCALIZED REELS",
+        detail:
+          "Writing high-retention Founder-POV and localized Hinglish/English Reel scripts built around Bengaluru youth and going-out behaviors."
+      },
+      {
+        label: "03. ON-GROUND SHOOTS & RAPID ITERATION",
+        detail:
+          "Running trend research, grassroots content experiments, and on-ground venue shoots while tracking content performance to iterate rapidly."
+      }
     ]
   },
 
@@ -1169,6 +1265,26 @@ function BrandLogoBadge({ brandId, size = "md" }) {
     );
   }
 
+  if (brandId === "rush") {
+    return (
+      <div
+        className={`${boxClass} bg-[#141414] text-[#FFFDF7] inline-flex items-center gap-2 shrink-0`}
+      >
+        <span className="w-6 h-6 bg-[#00B84D] border border-[#FFD400] text-[#141414] flex items-center justify-center font-condensed text-xs font-bold">
+          R⚡
+        </span>
+        <div className="leading-none text-left">
+          <span className="font-chunky font-bold tracking-wider text-sm sm:text-base uppercase block text-[#FFD400]">
+            RUSH
+          </span>
+          <span className="font-mono-code text-[8px] text-[#00B84D] tracking-widest uppercase block">
+            JOINRUSH.IN • BLR
+          </span>
+        </div>
+      </div>
+    );
+  }
+
   return null;
 }
 
@@ -1487,6 +1603,12 @@ export default function App() {
             </div>
 
             <nav className="flex flex-wrap items-center gap-1 sm:gap-2 font-mono-code text-[10px] sm:text-xs font-bold">
+              <a
+                href="#experience-section"
+                className="px-2 py-1 rounded bg-[#00B84D]/20 border border-[#141414] hover:bg-[#00B84D] hover:text-white transition-colors"
+              >
+                EXPERIENCE
+              </a>
               <a
                 href="#notebook-lab"
                 className="px-2 py-1 rounded hover:bg-[#FF1E6E] hover:text-white transition-colors"
@@ -2066,9 +2188,45 @@ export default function App() {
                   </div>
                 </div>
 
-                <p className="text-sm sm:text-lg text-[#27272A] leading-relaxed mb-5 sm:mb-7">
+                {/* Live Role Status Banner (Founder's Office at Rush) */}
+                <div className="mb-4 p-3 bg-[#FAF6EE] border-2 border-[#141414] shadow-[3px_3px_0px_#00B84D] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div className="flex items-start sm:items-center gap-2.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-[#00B84D] animate-ping shrink-0 mt-1.5 sm:mt-0" />
+                    <p className="font-mono-code text-xs font-bold text-[#141414] leading-relaxed">
+                      <span className="px-1.5 py-0.5 bg-[#141414] text-[#FFD400] mr-1.5">
+                        NOW // FOUNDER’S OFFICE @ RUSH
+                      </span>
+                      {PORTFOLIO_DATA.hero.currentStatus}
+                    </p>
+                  </div>
+                  <a
+                    href="#experience-section"
+                    className="font-mono-code text-[11px] font-bold text-[#2962FF] underline hover:text-[#D90429] shrink-0"
+                  >
+                    View Role ↓
+                  </a>
+                </div>
+
+                <p className="text-sm sm:text-lg text-[#27272A] leading-relaxed mb-4 sm:mb-5">
                   {PORTFOLIO_DATA.hero.subheadline}
                 </p>
+
+                {/* Core Skills Tag Bar */}
+                <div className="mb-5 sm:mb-7 pt-3 border-t border-dashed border-[#141414]/20">
+                  <span className="block font-mono-code text-[10px] font-bold uppercase text-[#52525B] mb-2">
+                    CORE SKILLS &amp; SPECIALTIES:
+                  </span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {PORTFOLIO_DATA.hero.skills.map((skill) => (
+                      <span
+                        key={skill}
+                        className="px-2.5 py-1 bg-[#141414] text-[#FFD400] font-mono-code text-[10px] font-bold border border-[#141414]"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
 
                 <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-4">
                   <a
@@ -2106,6 +2264,113 @@ export default function App() {
                   </a>
                 </div>
               </div>
+            </div>
+          </section>
+
+          {/* =================================================================
+              EXPERIENCE SECTION: CURRENT ROLE AT RUSH (FOUNDER'S OFFICE)
+          ================================================================== */}
+          <section
+            id="experience-section"
+            className="scroll-mt-16 px-5 sm:px-10 md:px-14 py-12 sm:py-16 border-b-2 border-[#141414] bg-[#FAF6EE]"
+          >
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+              <div>
+                <span className="inline-block px-3 py-1 bg-[#00B84D] text-[#141414] font-mono-code text-xs font-bold uppercase tracking-wider border border-[#141414] mb-2">
+                  EXPERIENCE // LIVE STARTUP &amp; COMMUNITY ROLES
+                </span>
+                <h2 className="font-condensed text-3xl sm:text-5xl uppercase tracking-wide text-[#141414]">
+                  Where I’m Executing Right Now
+                </h2>
+              </div>
+              <a
+                href="#live-work-rush"
+                className="font-mono-code text-xs font-bold text-[#D90429] underline hover:text-[#2962FF]"
+              >
+                JUMP TO RUSH LIVE BRAND WORK CARD ↓
+              </a>
+            </div>
+
+            <div className="space-y-6">
+              {PORTFOLIO_DATA.experience.map((exp, idx) => (
+                <article
+                  key={exp.id}
+                  className={`bg-white border-2 border-[#141414] p-6 sm:p-8 relative ${
+                    idx === 0
+                      ? "shadow-[8px_8px_0px_#00B84D]"
+                      : "shadow-[6px_6px_0px_#141414]"
+                  }`}
+                >
+                  <MaskingTape
+                    className="absolute -top-3 left-8"
+                    rotate={idx === 0 ? "-rotate-2" : "rotate-2"}
+                  />
+
+                  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 mb-5 border-b-2 border-[#141414]">
+                    <div className="flex flex-wrap items-center gap-3">
+                      {exp.brandId && (
+                        <BrandLogoBadge brandId={exp.brandId} size="lg" />
+                      )}
+                      <div>
+                        <div className="flex flex-wrap items-center gap-2 mb-1">
+                          <span className="px-2.5 py-0.5 bg-[#141414] text-[#FFD400] font-mono-code text-[10px] font-bold uppercase inline-flex items-center gap-1.5">
+                            {exp.isCurrent && (
+                              <span className="w-2 h-2 rounded-full bg-[#00B84D] animate-ping" />
+                            )}
+                            <span>{exp.badge}</span>
+                          </span>
+                          <span className="px-2 py-0.5 bg-[#FAF6EE] border border-[#141414] font-mono-code text-[11px] font-bold text-[#141414]">
+                            {exp.dates}
+                          </span>
+                        </div>
+                        <h3 className="font-chunky text-xl sm:text-3xl text-[#141414]">
+                          {exp.title}
+                        </h3>
+                      </div>
+                    </div>
+
+                    <div className="lg:text-right font-mono-code text-xs">
+                      <a
+                        href={exp.companyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-bold text-[#2962FF] hover:text-[#D90429] underline inline-flex items-center gap-1 text-sm"
+                      >
+                        <span>{exp.company}</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                      <span className="block text-[#52525B] font-bold mt-0.5">
+                        {exp.location}
+                      </span>
+                    </div>
+                  </div>
+
+                  <ul className="space-y-2.5 text-sm sm:text-base text-[#27272A] leading-relaxed mb-5">
+                    {exp.bullets.map((bullet, bIdx) => (
+                      <li key={bIdx} className="flex items-start gap-2.5">
+                        <span className="px-1.5 py-0.5 bg-[#FFD400] border border-[#141414] font-mono-code text-[10px] font-bold text-[#141414] shrink-0 mt-0.5">
+                          0{bIdx + 1}
+                        </span>
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="pt-3 border-t border-dashed border-[#141414]/20 flex flex-wrap items-center gap-1.5">
+                    <span className="font-mono-code text-[10px] font-bold uppercase text-[#52525B] mr-1">
+                      SKILLS APPLIED:
+                    </span>
+                    {exp.skills.map((sk) => (
+                      <span
+                        key={sk}
+                        className="px-2.5 py-0.5 bg-[#FAF6EE] border border-[#141414] font-mono-code text-[10px] font-bold text-[#141414]"
+                      >
+                        {sk}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              ))}
             </div>
           </section>
 
@@ -2221,6 +2486,85 @@ export default function App() {
                 </span>
               </button>
             </div>
+
+            {/* ---------------------------------------------------------------
+                FEATURED LIVE BRAND WORK CARD: RUSH (FOUNDER'S OFFICE)
+            ---------------------------------------------------------------- */}
+            <article
+              id="live-work-rush"
+              className="scroll-mt-20 bg-[#141414] text-[#FAF6EE] border-4 border-[#141414] p-6 sm:p-10 shadow-[8px_8px_0px_#00B84D] relative"
+            >
+              <MaskingTape className="absolute -top-3 left-10" rotate="-rotate-2" />
+
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 mb-6 border-b-2 border-white/15">
+                <div className="flex flex-wrap items-center gap-3">
+                  <BrandLogoBadge brandId="rush" size="lg" />
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2 mb-1">
+                      <span className="px-2.5 py-0.5 bg-[#00B84D] text-[#141414] font-mono-code text-xs font-bold inline-flex items-center gap-1.5">
+                        <span className="w-2 h-2 rounded-full bg-[#141414] animate-ping" />
+                        <span>{PORTFOLIO_DATA.liveBrandWork.tag}</span>
+                      </span>
+                      <span className="px-2.5 py-0.5 bg-[#FFD400] text-[#141414] font-mono-code text-xs font-bold">
+                        DEC 2026 - PRESENT
+                      </span>
+                    </div>
+                    <h3 className="font-chunky text-2xl sm:text-4xl text-[#FFD400]">
+                      {PORTFOLIO_DATA.liveBrandWork.title}
+                    </h3>
+                  </div>
+                </div>
+
+                <a
+                  href={PORTFOLIO_DATA.liveBrandWork.companyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="self-start lg:self-auto px-4 py-2 bg-[#FFD400] text-[#141414] border-2 border-white font-mono-code text-xs font-bold hover:bg-[#00B84D] transition-colors inline-flex items-center gap-1.5"
+                >
+                  <span>visit joinrush.in</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+
+              <p className="text-base sm:text-lg text-white/90 leading-relaxed mb-6 max-w-4xl">
+                {PORTFOLIO_DATA.liveBrandWork.description}
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-6">
+                {PORTFOLIO_DATA.liveBrandWork.pillars.map((pillar) => (
+                  <div
+                    key={pillar.label}
+                    className="bg-[#1F1F23] border-2 border-white/20 p-5"
+                  >
+                    <span className="inline-block px-2 py-0.5 bg-[#00B84D] text-[#141414] font-mono-code text-[10px] font-bold mb-2.5">
+                      {pillar.label}
+                    </span>
+                    <p className="text-sm text-white/85 leading-relaxed">
+                      {pillar.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-mono-code text-[10px] font-bold uppercase text-[#FFD400]">
+                    SKILLS &amp; TAGS:
+                  </span>
+                  {PORTFOLIO_DATA.liveBrandWork.skills.map((tag) => (
+                    <span
+                      key={tag}
+                      className="px-2.5 py-1 bg-white/10 border border-white/25 text-white font-mono-code text-[11px] font-bold"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <span className="font-mono-code text-xs text-[#00B84D] font-bold">
+                  FOUNDER’S OFFICE • BENGALURU
+                </span>
+              </div>
+            </article>
 
             {/* ---------------------------------------------------------------
                 CLASSY BRAND ROSTER & DELIVERABLE DIRECTORY (CLICK TO JUMP)
@@ -4865,7 +5209,7 @@ export default function App() {
                   INTERNSHIPS • FREELANCE • BRAND SPRINTS
                 </span>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-6">
                 {PORTFOLIO_DATA.scopeOfWork.map((item) => (
                   <div
                     key={item.num}
@@ -4888,6 +5232,23 @@ export default function App() {
                     </p>
                   </div>
                 ))}
+              </div>
+
+              {/* Skills Tag Strip */}
+              <div className="bg-white border-2 border-[#141414] p-4 sm:p-5 shadow-[4px_4px_0px_#141414] flex flex-wrap items-center justify-between gap-3">
+                <span className="font-mono-code text-xs font-bold uppercase text-[#141414]">
+                  SKILLS &amp; CAPABILITIES:
+                </span>
+                <div className="flex flex-wrap gap-2">
+                  {PORTFOLIO_DATA.hero.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="px-3 py-1 bg-[#FAF6EE] border border-[#141414] font-mono-code text-xs font-bold text-[#141414]"
+                    >
+                      ✓ {skill}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </section>
