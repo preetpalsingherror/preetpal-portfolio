@@ -1288,6 +1288,144 @@ function BrandLogoBadge({ brandId, size = "md" }) {
   return null;
 }
 
+function SkillLineIcon({ type }) {
+  const commonProps = {
+    viewBox: "0 0 64 64",
+    fill: "none",
+    stroke: "#141414",
+    strokeWidth: "2.2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    className: "w-12 h-12 sm:w-14 sm:h-14 shrink-0 transition-transform duration-200 group-hover:scale-110"
+  };
+
+  if (type === "pen") {
+    return (
+      <svg {...commonProps}>
+        {/* Diagonal Fountain Pen */}
+        <path d="M44 10 L54 20 L26 48 L16 38 Z" />
+        <path d="M39 15 L49 25" />
+        <path d="M16 38 L10 54 L26 48" />
+        <path d="M10 54 L18 46" />
+        <circle cx="19" cy="45" r="1.5" fill="#141414" />
+        <path d="M47 7 L57 17" stroke="#FF5C00" strokeWidth="2.4" />
+      </svg>
+    );
+  }
+
+  if (type === "laptop") {
+    return (
+      <svg {...commonProps}>
+        {/* Open Laptop */}
+        <rect x="12" y="14" width="40" height="26" rx="2" />
+        <rect x="16" y="18" width="32" height="18" rx="1" strokeWidth="1.6" />
+        <path d="M6 40 H58 L54 47 H10 Z" />
+        <path d="M27 43 H37" />
+      </svg>
+    );
+  }
+
+  if (type === "lightbulb") {
+    return (
+      <svg {...commonProps}>
+        {/* Glowing Ideation Lightbulb */}
+        <path d="M24 38 C19 34, 18 27, 21 21 C24 15, 32 13, 38 15 C44 17, 47 24, 44 31 C42 35, 40 36, 40 38 Z" />
+        <path d="M25 42 H39" />
+        <path d="M26 46 H38" />
+        <path d="M29 50 H35" />
+        {/* Inner Filament */}
+        <path d="M29 38 V30 L26 26 M35 38 V30 L38 26" stroke="#FF5C00" strokeWidth="2" />
+        {/* Idea Rays */}
+        <path d="M32 6 V10" />
+        <path d="M14 14 L17 17" />
+        <path d="M50 14 L47 17" />
+        <path d="M10 27 H14" />
+        <path d="M50 27 H54" />
+      </svg>
+    );
+  }
+
+  if (type === "presentation") {
+    return (
+      <svg {...commonProps}>
+        {/* Presenter + Easel Board */}
+        <rect x="26" y="12" width="28" height="22" rx="1.5" />
+        <path d="M34 34 L30 52" />
+        <path d="M46 34 L50 52" />
+        <path d="M40 34 V49" />
+        {/* Presenter Figure */}
+        <circle cx="15" cy="21" r="4.5" />
+        <path d="M10 52 V34 C10 30, 13 28, 17 28 L27 24" />
+        <path d="M19 36 V52" />
+        <path d="M33 20 H47 M33 26 H43" stroke="#3B4CCA" strokeWidth="2" />
+      </svg>
+    );
+  }
+
+  if (type === "clock") {
+    return (
+      <svg {...commonProps}>
+        {/* Clock with Checkmark */}
+        <circle cx="32" cy="32" r="21" />
+        <path d="M32 15 V18" />
+        <path d="M32 46 V49" />
+        <path d="M15 32 H18" />
+        <path d="M46 32 H49" />
+        <path d="M23 32 L29 38 L42 25" stroke="#141414" strokeWidth="3" />
+      </svg>
+    );
+  }
+
+  if (type === "puzzle") {
+    return (
+      <svg {...commonProps}>
+        {/* Interlocking Jigsaw Puzzle Pieces */}
+        <rect x="12" y="32" width="18" height="18" rx="1.5" />
+        <rect x="30" y="32" width="18" height="18" rx="1.5" />
+        <rect x="12" y="14" width="18" height="18" rx="1.5" />
+        {/* Floating 4th Piece being solved */}
+        <rect
+          x="34"
+          y="10"
+          width="18"
+          height="18"
+          rx="1.5"
+          stroke="#FF5C00"
+          fill="#FFFDF9"
+        />
+        <circle cx="30" cy="41" r="3" fill="#FAF6EE" />
+        <circle cx="21" cy="32" r="3" fill="#FAF6EE" />
+      </svg>
+    );
+  }
+
+  if (type === "book") {
+    return (
+      <svg {...commonProps}>
+        {/* Standing 3D Hardcover Book */}
+        <path d="M18 14 L42 10 V46 L18 52 Z" fill="#FFFDF9" />
+        <path d="M18 14 C14 14, 14 18, 18 18 L42 14" />
+        <path d="M14 16 V50 C14 52, 16 53, 18 52" />
+        <path d="M24 22 L36 20 M24 28 L34 26" strokeWidth="1.8" />
+      </svg>
+    );
+  }
+
+  if (type === "breathing") {
+    return (
+      <svg {...commonProps}>
+        {/* Minimalist Side-Profile Head Exhaling Calm Air Swirls */}
+        <path d="M22 52 V44 C15 43, 12 36, 12 28 C12 18, 20 12, 30 12 C38 12, 42 17, 42 23 L46 29 L42 32 V37 C42 40, 38 42, 33 42 V52" />
+        {/* Mindful Breath Swirls */}
+        <path d="M47 34 H55 C58 34, 58 30, 55 30" stroke="#3B4CCA" strokeWidth="2.2" />
+        <path d="M46 39 H53 C56 39, 56 43, 53 43" stroke="#FF5C00" strokeWidth="2.2" />
+      </svg>
+    );
+  }
+
+  return null;
+}
+
 export default function App() {
   const links = PORTFOLIO_DATA.links;
 
@@ -1608,6 +1746,12 @@ export default function App() {
                 className="px-2 py-1 rounded bg-[#00B84D]/20 border border-[#141414] hover:bg-[#00B84D] hover:text-white transition-colors"
               >
                 EXPERIENCE
+              </a>
+              <a
+                href="#skills-section"
+                className="px-2 py-1 rounded hover:bg-[#3B4CCA] hover:text-white transition-colors"
+              >
+                SKILLS
               </a>
               <a
                 href="#notebook-lab"
@@ -2371,6 +2515,195 @@ export default function App() {
                   </div>
                 </article>
               ))}
+            </div>
+          </section>
+
+          {/* =================================================================
+              CLEAN & BEAUTIFUL EDITORIAL SKILLS SECTION (INSPIRED BY REFERENCE)
+          ================================================================== */}
+          <section
+            id="skills-section"
+            className="scroll-mt-16 px-5 sm:px-10 md:px-14 py-14 sm:py-18 border-b-2 border-[#141414] bg-[#FDFBF7] relative"
+          >
+            <div className="max-w-5xl mx-auto">
+              {/* Top Row: 3 Core Marketing Pillars in Vibrant Orange */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center pb-12 mb-10 border-b border-[#141414]/15">
+                <div className="group">
+                  <h3 className="font-chunky text-2xl sm:text-3xl font-bold text-[#FF5C00] tracking-tight mb-1">
+                    Content Marketing
+                  </h3>
+                  <p className="font-mono-code text-[11px] font-bold text-[#52525B] uppercase">
+                    Short-Form Reels • Founder-POV • Carousels
+                  </p>
+                </div>
+
+                <div className="group">
+                  <h3 className="font-chunky text-2xl sm:text-3xl font-bold text-[#FF5C00] tracking-tight mb-1">
+                    Marketing Strategy
+                  </h3>
+                  <p className="font-mono-code text-[11px] font-bold text-[#52525B] uppercase">
+                    Consumer Audits • Funnel Hooks • Positioning
+                  </p>
+                </div>
+
+                <div className="group">
+                  <h3 className="font-chunky text-2xl sm:text-3xl font-bold text-[#FF5C00] tracking-tight mb-1">
+                    Digital Marketing
+                  </h3>
+                  <p className="font-mono-code text-[11px] font-bold text-[#52525B] uppercase">
+                    Organic Growth • Push &amp; WhatsApp Retention
+                  </p>
+                </div>
+              </div>
+
+              {/* Row 1: TECHNICAL SKILLS */}
+              <div className="mb-12">
+                <div className="mb-7">
+                  <span className="inline-block px-5 py-1.5 bg-[#3B4CCA] text-white font-condensed text-xl sm:text-2xl tracking-wider uppercase rounded-lg shadow-[3px_3px_0px_#141414]">
+                    TECHNICAL SKILLS
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                  <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                    <SkillLineIcon type="pen" />
+                    <div>
+                      <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                        Copywriting
+                      </span>
+                      <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                        Scripts, Ads &amp; Web
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                    <SkillLineIcon type="laptop" />
+                    <div>
+                      <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                        Researching
+                      </span>
+                      <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                        Trends &amp; Brand Audits
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                    <SkillLineIcon type="lightbulb" />
+                    <div>
+                      <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                        Ideation
+                      </span>
+                      <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                        Founder-POV &amp; Hooks
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                    <SkillLineIcon type="presentation" />
+                    <div>
+                      <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                        Presentation
+                      </span>
+                      <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                        9:16 Storyboards
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Row 2: SOFT SKILLS & WHEN I DON'T WORK */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 pb-10">
+                {/* Left Column: SOFT SKILLS */}
+                <div>
+                  <div className="mb-7">
+                    <span className="inline-block px-5 py-1.5 bg-[#3B4CCA] text-white font-condensed text-xl sm:text-2xl tracking-wider uppercase rounded-lg shadow-[3px_3px_0px_#141414]">
+                      SOFT SKILLS
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-6 sm:gap-8">
+                    <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                      <SkillLineIcon type="clock" />
+                      <div>
+                        <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-tight">
+                          Time
+                          <br />
+                          Management
+                        </span>
+                      </div>
+                    </div>
+
+                    <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                      <SkillLineIcon type="puzzle" />
+                      <div>
+                        <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                          Problem-solving
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Right Column: WHEN I DON'T WORK */}
+                <div>
+                  <div className="mb-7">
+                    <span className="inline-block px-5 py-1.5 bg-[#3B4CCA] text-white font-condensed text-xl sm:text-2xl tracking-wider uppercase rounded-lg shadow-[3px_3px_0px_#141414]">
+                      WHEN I DON’T WORK
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-6 sm:gap-8">
+                    <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                      <SkillLineIcon type="book" />
+                      <div>
+                        <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                          Reading
+                        </span>
+                        <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                          &amp; Writing Verse
+                        </span>
+                      </div>
+                    </div>
+
+                    <div className="group flex items-center gap-3.5 sm:gap-4 p-3 rounded-lg hover:bg-[#FAF6EE] transition-colors">
+                      <SkillLineIcon type="breathing" />
+                      <div>
+                        <span className="font-chunky text-lg sm:text-xl text-[#141414] block leading-snug">
+                          Breathing
+                        </span>
+                        <span className="font-mono-code text-[10px] font-bold text-[#52525B] uppercase block">
+                          &amp; Unhurried Rides
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Clean Bottom Signature Divider Line (Matches Reference Image) */}
+              <div className="pt-4 border-t border-[#141414]/30 flex flex-wrap items-center justify-between gap-3 font-mono-code text-xs text-[#71717A]">
+                <span>BLR • INDIA</span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {[
+                    "Short-Form Scriptwriting",
+                    "Organic Growth",
+                    "Founder-POV Content",
+                    "Reels Strategy"
+                  ].map((pill) => (
+                    <span
+                      key={pill}
+                      className="px-2 py-0.5 bg-[#FAF6EE] border border-[#141414]/30 text-[#141414] text-[10px] font-bold rounded"
+                    >
+                      {pill}
+                    </span>
+                  ))}
+                </div>
+                <span>PreetpalSingh@2026</span>
+              </div>
             </div>
           </section>
 
